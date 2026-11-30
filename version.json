@@ -1,5 +1,5 @@
 {
-  "version": "20261201.0031",
+  "version": "1.1.0",
   "url": "https://gitee.com/chengfu080116/strategic-depth/raw/master/我的刀盾.zip",
-  "note": "提示框按钮文字不再被截断，下载窗口按钮完整；安装包改名为「我的刀盾.zip」。"
+  "note": "1.1.0：新增程序内下载更新、弹窗按钮文字不再被截断、清理确认框不再压字"
 }

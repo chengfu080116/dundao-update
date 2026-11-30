@@ -1,5 +1,5 @@
 {
-  "version": "20261201.0030",
-  "url": "https://gitee.com/chengfu080116/strategic-depth/raw/master/dun-dao.zip",
-  "note": "这是测试版本号，用来演示程序内下载。下载回来的文件内容和 0020 一样，不用覆盖。"
+  "version": "20261201.0031",
+  "url": "https://gitee.com/chengfu080116/strategic-depth/raw/master/我的刀盾.zip",
+  "note": "提示框按钮文字不再被截断，下载窗口按钮完整；安装包改名为「我的刀盾.zip」。"
 }

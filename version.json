@@ -1,5 +1,5 @@
 {
-  "version": "20261201.0020",
+  "version": "20261201.0030",
   "url": "https://gitee.com/chengfu080116/strategic-depth/raw/master/dun-dao.zip",
-  "note": "新增程序内下载更新：检测到新版后直接在程序里下载，带进度条，不跳浏览器。"
+  "note": "这是测试版本号，用来演示程序内下载。下载回来的文件内容和 0020 一样，不用覆盖。"
 }
